@@ -1,0 +1,6 @@
+Id,Title,Author,ISBN,Price,PageCount,Genre,PublishDate,IsAvailable
+1,Clean Code,Robert C. Martin,978-0132350884,50.99,464,Programming,2008-08-01,true
+2,The Pragmatic Programmer,Andrew Hunt David Thomas,978-1475221381,45.99,384,Programming,2019-10-01,true
+3,Design Patterns,Gang of Four,978-0201633610,65.99,416,Computer Science,1994-11-10,true
+4,The Mythical Man-Month,Frederick P. Brooks Jr.,978-0201835952,55.99,322,Software Engineering,1995-08-01,true
+5,Code Complete,Steve McConnell,978-0735619678,72.99,896,Programming,2004-05-27,true
